@@ -11,4 +11,4 @@ My classwork from [BIMM143 at UC San Diego](https://bioboot.github.io/bimm143_F2
 - Class 11: [Structural Bioinformatics (pt2 AlphaFold)](Class11/Class11)
 - Class 12: [Transcriptomics and the analysis of RNA-Seq data](Class12/Class12)
 - Class 13: [RNA-Seq analysis mini-project](Class13/Class13)
-- 
+
