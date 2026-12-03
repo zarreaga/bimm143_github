@@ -5,10 +5,10 @@ My classwork from [BIMM143 at UC San Diego](https://bioboot.github.io/bimm143_F2
 - Class 05: [Data Viz with ggplot](Class05/Class05)
 - Class 06: [R functions](Class06/Class06)
 - Class 07: [Machine learning for Bioinformatics](Class07/Class07)
-- Class 08: [Unsupervised learning mini-project]()
-- Class 09: [Structural bioinformatics]()
-- Class 10: [Candy mini-project]()
-- Class 11: 
-- Class 12:
-- Class 13:
-- Class 14:
+- Class 08: [Unsupervised learning mini-project](Class08/Class08)
+- Class 09: [Structural bioinformatics](Class09_pt.2/Class09_pt.2)
+- Class 10: [Candy mini-project](CandyProject/CandyProject)
+- Class 11: [Structural Bioinformatics (pt2 AlphaFold)](Class11/Class11)
+- Class 12: [Transcriptomics and the analysis of RNA-Seq data](Class12/Class12)
+- Class 13: [RNA-Seq analysis mini-project](Class13/Class13)
+- 
