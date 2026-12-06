@@ -1,7 +1,7 @@
 ---
 title: "Class 4 First Steps with R"
 author: "Zarina Arreaga"
-format: gfm
+format: pdf
 ---
 
 ```{r}
