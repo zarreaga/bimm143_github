@@ -246,7 +246,7 @@ We can use “base R” `hist()` or **ggplot2** `geom_histogram()` here:
 hist(candy$winpercent, breaks=10)
 ```
 
-![](CandyProject_files/figure-commonmark/unnamed-chunk-12-1.png)
+![](Class10_files/figure-commonmark/unnamed-chunk-12-1.png)
 
 ``` r
 library("ggplot2")
@@ -256,7 +256,7 @@ ggplot(candy)+
   theme_bw()
 ```
 
-![](CandyProject_files/figure-commonmark/unnamed-chunk-13-1.png)
+![](Class10_files/figure-commonmark/unnamed-chunk-13-1.png)
 
 > Q9. Is the distribution of winpercent values symmetrical?
 
@@ -380,7 +380,7 @@ ggplot(candy) +
   geom_col()
 ```
 
-![](CandyProject_files/figure-commonmark/unnamed-chunk-21-1.png)
+![](Class10_files/figure-commonmark/unnamed-chunk-21-1.png)
 
 > Q16. This is quite ugly, use the reorder() function to get the bars
 > sorted by winpercent?
@@ -392,7 +392,7 @@ ggplot(candy) +
   ylab("")
 ```
 
-![](CandyProject_files/figure-commonmark/unnamed-chunk-22-1.png)
+![](Class10_files/figure-commonmark/unnamed-chunk-22-1.png)
 
 ``` r
 my_cols <- rep("black", nrow(candy))
@@ -425,7 +425,7 @@ ggplot(candy) +
   ylab("")
 ```
 
-![](CandyProject_files/figure-commonmark/unnamed-chunk-24-1.png)
+![](Class10_files/figure-commonmark/unnamed-chunk-24-1.png)
 
 > Q17. What is the worst ranked chocolate candy?
 
@@ -446,7 +446,7 @@ ggplot(candy) +
   geom_text_repel(col=my_cols, size=3.3, max.overlaps = 5)
 ```
 
-![](CandyProject_files/figure-commonmark/unnamed-chunk-25-1.png)
+![](Class10_files/figure-commonmark/unnamed-chunk-25-1.png)
 
 > Q19. Which candy type is the highest ranked in terms of winpercent for
 > the least money
@@ -489,7 +489,7 @@ library(corrplot)
 corrplot(cij)
 ```
 
-![](CandyProject_files/figure-commonmark/unnamed-chunk-28-1.png)
+![](Class10_files/figure-commonmark/unnamed-chunk-28-1.png)
 
 > Q22. Examining this plot what two variables are anti-correlated
 > (i.e. have minus values)?
@@ -532,7 +532,7 @@ ggplot(pca$x)+
   geom_text_repel(col=my_cols)
 ```
 
-![](CandyProject_files/figure-commonmark/unnamed-chunk-30-1.png)
+![](Class10_files/figure-commonmark/unnamed-chunk-30-1.png)
 
 ``` r
 my_cols
@@ -560,7 +560,7 @@ ggplot(pca$rotation)+
   geom_col()
 ```
 
-![](CandyProject_files/figure-commonmark/unnamed-chunk-31-1.png)
+![](Class10_files/figure-commonmark/unnamed-chunk-31-1.png)
 
 ``` r
 ggplot(pca$rotation) +
@@ -569,7 +569,7 @@ ggplot(pca$rotation) +
   labs(title = "PCA Loadings for PC1", x = "PC1 Loading", y = "Variable")
 ```
 
-![](CandyProject_files/figure-commonmark/unnamed-chunk-32-1.png)
+![](Class10_files/figure-commonmark/unnamed-chunk-32-1.png)
 
 > Q24. Complete the code to generate the loadings plot above. What
 > original variables are picked up strongly by PC1 in the positive

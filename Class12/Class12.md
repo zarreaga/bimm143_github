@@ -919,7 +919,7 @@ pathview(gene.data=foldchanges, pathway.id="hsa05310")
 
     'select()' returned 1:1 mapping between keys and columns
 
-    Info: Working in directory /Users/zarinaarreaga/Desktop/Bioinformatics/bimm143_github/Class12
+    Info: Working in directory /Users/zarinaarreaga/Desktop/bimm143_github/Class12
 
     Info: Writing image file hsa05310.pathview.png
 
@@ -929,7 +929,7 @@ pathview(gene.data=foldchanges, pathway.id="hsa05332")
 
     'select()' returned 1:1 mapping between keys and columns
 
-    Info: Working in directory /Users/zarinaarreaga/Desktop/Bioinformatics/bimm143_github/Class12
+    Info: Working in directory /Users/zarinaarreaga/Desktop/bimm143_github/Class12
 
     Info: Writing image file hsa05332.pathview.png
 
@@ -941,7 +941,7 @@ pathview(gene.data = foldchanges, pathway.id = "hsa04940")
 
     'select()' returned 1:1 mapping between keys and columns
 
-    Info: Working in directory /Users/zarinaarreaga/Desktop/Bioinformatics/bimm143_github/Class12
+    Info: Working in directory /Users/zarinaarreaga/Desktop/bimm143_github/Class12
 
     Info: Writing image file hsa04940.pathview.png
 

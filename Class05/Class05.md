@@ -31,7 +31,7 @@ A base R plot:
 plot(cars)
 ```
 
-![](Class-05_files/figure-commonmark/unnamed-chunk-2-1.png)
+![](Class05_files/figure-commonmark/unnamed-chunk-2-1.png)
 
 Now for **ggplot2** Before I can use ggplot2 I need to install it on my
 computer. To do this we can use the function
@@ -49,7 +49,7 @@ library(ggplot2)
 ggplot(cars)
 ```
 
-![](Class-05_files/figure-commonmark/unnamed-chunk-3-1.png)
+![](Class05_files/figure-commonmark/unnamed-chunk-3-1.png)
 
 Every ggplot needs at least 3 inputs:
 
@@ -63,7 +63,7 @@ ggplot(cars)+
   geom_point()
 ```
 
-![](Class-05_files/figure-commonmark/unnamed-chunk-4-1.png)
+![](Class05_files/figure-commonmark/unnamed-chunk-4-1.png)
 
 \##Let’s add some features (more layers)
 
@@ -79,7 +79,7 @@ ggplot(cars)+
 
     `geom_smooth()` using method = 'loess' and formula = 'y ~ x'
 
-![](Class-05_files/figure-commonmark/unnamed-chunk-5-1.png)
+![](Class05_files/figure-commonmark/unnamed-chunk-5-1.png)
 
 Add a theme, custom axis labels and plot title:
 
@@ -94,7 +94,7 @@ ggplot(cars)+
 
     `geom_smooth()` using formula = 'y ~ x'
 
-![](Class-05_files/figure-commonmark/unnamed-chunk-6-1.png)
+![](Class05_files/figure-commonmark/unnamed-chunk-6-1.png)
 
 \##Gene Expression Plot
 
@@ -123,7 +123,7 @@ ggplot(genes)+
   labs(x="No drug", y="Drug", title = "GLP-1 Inhibitor Effects on Gene Expression")
 ```
 
-![](Class-05_files/figure-commonmark/unnamed-chunk-8-1.png)
+![](Class05_files/figure-commonmark/unnamed-chunk-8-1.png)
 
 Q.Use the nrow() function to find out how many genes are in this
 dataset. What is your answer?
@@ -215,7 +215,7 @@ ggplot(gapminder)+
   geom_point(alpha = 0.2)
 ```
 
-![](Class-05_files/figure-commonmark/unnamed-chunk-16-1.png)
+![](Class05_files/figure-commonmark/unnamed-chunk-16-1.png)
 
 ``` r
 ggplot(gapminder)+
@@ -223,7 +223,7 @@ ggplot(gapminder)+
   geom_point(alpha = 0.2)
 ```
 
-![](Class-05_files/figure-commonmark/unnamed-chunk-17-1.png)
+![](Class05_files/figure-commonmark/unnamed-chunk-17-1.png)
 
 One useful layer we can add to explore big datasets like this is called
 “facetting”
@@ -235,7 +235,7 @@ ggplot(gapminder)+
   facet_wrap(~continent)
 ```
 
-![](Class-05_files/figure-commonmark/unnamed-chunk-18-1.png)
+![](Class05_files/figure-commonmark/unnamed-chunk-18-1.png)
 
 \###Limit to 1977 and 2007
 
@@ -288,7 +288,7 @@ ggplot(gapminder)+
 
     `stat_bin()` using `bins = 30`. Pick better value `binwidth`.
 
-![](Class-05_files/figure-commonmark/unnamed-chunk-20-1.png)
+![](Class05_files/figure-commonmark/unnamed-chunk-20-1.png)
 
 ``` r
 ggplot(gapminder)+
@@ -296,4 +296,4 @@ ggplot(gapminder)+
   geom_boxplot()
 ```
 
-![](Class-05_files/figure-commonmark/unnamed-chunk-21-1.png)
+![](Class05_files/figure-commonmark/unnamed-chunk-21-1.png)

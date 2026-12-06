@@ -598,7 +598,7 @@ pathview(gene.data = foldchanges, pathway.id = "hsa04110")
 
     'select()' returned 1:1 mapping between keys and columns
 
-    Info: Working in directory /Users/zarinaarreaga/Desktop/Bioinformatics/bimm143_github/Class13
+    Info: Working in directory /Users/zarinaarreaga/Desktop/bimm143_github/Class13
 
     Info: Writing image file hsa04110.pathview.png
 
@@ -615,7 +615,7 @@ pathview(gene.data = foldchanges, pathway.id = "hsa04110", kegg.native = FALSE)
     [1,] "9"  "300"
     [2,] "9"  "306"
 
-    Info: Working in directory /Users/zarinaarreaga/Desktop/Bioinformatics/bimm143_github/Class13
+    Info: Working in directory /Users/zarinaarreaga/Desktop/bimm143_github/Class13
 
     Info: Writing image file hsa04110.pathview.pdf
 
@@ -644,31 +644,31 @@ pathview(gene.data = foldchanges, pathway.id = keggresids, species = "hsa")
 
     'select()' returned 1:1 mapping between keys and columns
 
-    Info: Working in directory /Users/zarinaarreaga/Desktop/Bioinformatics/bimm143_github/Class13
+    Info: Working in directory /Users/zarinaarreaga/Desktop/bimm143_github/Class13
 
     Info: Writing image file hsa04640.pathview.png
 
     'select()' returned 1:1 mapping between keys and columns
 
-    Info: Working in directory /Users/zarinaarreaga/Desktop/Bioinformatics/bimm143_github/Class13
+    Info: Working in directory /Users/zarinaarreaga/Desktop/bimm143_github/Class13
 
     Info: Writing image file hsa04630.pathview.png
 
     'select()' returned 1:1 mapping between keys and columns
 
-    Info: Working in directory /Users/zarinaarreaga/Desktop/Bioinformatics/bimm143_github/Class13
+    Info: Working in directory /Users/zarinaarreaga/Desktop/bimm143_github/Class13
 
     Info: Writing image file hsa00140.pathview.png
 
     'select()' returned 1:1 mapping between keys and columns
 
-    Info: Working in directory /Users/zarinaarreaga/Desktop/Bioinformatics/bimm143_github/Class13
+    Info: Working in directory /Users/zarinaarreaga/Desktop/bimm143_github/Class13
 
     Info: Writing image file hsa04142.pathview.png
 
     'select()' returned 1:1 mapping between keys and columns
 
-    Info: Working in directory /Users/zarinaarreaga/Desktop/Bioinformatics/bimm143_github/Class13
+    Info: Working in directory /Users/zarinaarreaga/Desktop/bimm143_github/Class13
 
     Info: Writing image file hsa04330.pathview.png
 
@@ -701,31 +701,31 @@ pathview(gene.data = foldchanges, pathway.id = keggresids_down, species = "hsa")
 
     'select()' returned 1:1 mapping between keys and columns
 
-    Info: Working in directory /Users/zarinaarreaga/Desktop/Bioinformatics/bimm143_github/Class13
+    Info: Working in directory /Users/zarinaarreaga/Desktop/bimm143_github/Class13
 
     Info: Writing image file hsa04110.pathview.png
 
     'select()' returned 1:1 mapping between keys and columns
 
-    Info: Working in directory /Users/zarinaarreaga/Desktop/Bioinformatics/bimm143_github/Class13
+    Info: Working in directory /Users/zarinaarreaga/Desktop/bimm143_github/Class13
 
     Info: Writing image file hsa03030.pathview.png
 
     'select()' returned 1:1 mapping between keys and columns
 
-    Info: Working in directory /Users/zarinaarreaga/Desktop/Bioinformatics/bimm143_github/Class13
+    Info: Working in directory /Users/zarinaarreaga/Desktop/bimm143_github/Class13
 
     Info: Writing image file hsa03013.pathview.png
 
     'select()' returned 1:1 mapping between keys and columns
 
-    Info: Working in directory /Users/zarinaarreaga/Desktop/Bioinformatics/bimm143_github/Class13
+    Info: Working in directory /Users/zarinaarreaga/Desktop/bimm143_github/Class13
 
     Info: Writing image file hsa03440.pathview.png
 
     'select()' returned 1:1 mapping between keys and columns
 
-    Info: Working in directory /Users/zarinaarreaga/Desktop/Bioinformatics/bimm143_github/Class13
+    Info: Working in directory /Users/zarinaarreaga/Desktop/bimm143_github/Class13
 
     Info: Writing image file hsa04114.pathview.png
 

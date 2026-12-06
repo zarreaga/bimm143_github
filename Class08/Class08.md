@@ -221,7 +221,7 @@ cumulative proportion reaches **91.010%** at PC7.
 biplot(wisc.pr)
 ```
 
-![](Class08miniproject_files/figure-commonmark/unnamed-chunk-6-1.png)
+![](Class08_files/figure-commonmark/unnamed-chunk-6-1.png)
 
 > **Q7. What stands out to you about this plot? Is it easy or difficult
 > to understand? Why?**
@@ -240,7 +240,7 @@ ggplot(wisc.pr$x) +
   geom_point()
 ```
 
-![](Class08miniproject_files/figure-commonmark/unnamed-chunk-7-1.png)
+![](Class08_files/figure-commonmark/unnamed-chunk-7-1.png)
 
 > **Q8. Generate a similar plot for principal components 1 and 3. What
 > do you notice about these plots?**
@@ -251,7 +251,7 @@ ggplot(wisc.pr$x) +
   geom_point()
 ```
 
-![](Class08miniproject_files/figure-commonmark/unnamed-chunk-8-1.png)
+![](Class08_files/figure-commonmark/unnamed-chunk-8-1.png)
 
 In both plots, PC1 clearly separates the malignant samples on the left
 from the benign samples on the right but the PC1 vs PC2 plot shows a
@@ -279,7 +279,7 @@ plot(c(1, pve), xlab = "Principal Component",
      ylim = c(0, 1), type = "o")
 ```
 
-![](Class08miniproject_files/figure-commonmark/unnamed-chunk-10-1.png)
+![](Class08_files/figure-commonmark/unnamed-chunk-10-1.png)
 
 ``` r
 # Alternative scree plot of the same data, note data driven y-axis
@@ -288,7 +288,7 @@ barplot(pve, ylab = "Percent of Variance Explained",
 axis(2, at = pve, labels = round(pve, 2) * 100)
 ```
 
-![](Class08miniproject_files/figure-commonmark/unnamed-chunk-11-1.png)
+![](Class08_files/figure-commonmark/unnamed-chunk-11-1.png)
 
 ### Communicating PCA results
 
@@ -358,7 +358,7 @@ plot(wisc.hclust)
 abline(h = 19, col = "red", lty = 2)
 ```
 
-![](Class08miniproject_files/figure-commonmark/unnamed-chunk-14-1.png)
+![](Class08_files/figure-commonmark/unnamed-chunk-14-1.png)
 
 At a height of h = 19 , cutting the dendrogram intersects 4 vertical
 branches resulting in 4 clusters.
@@ -384,7 +384,7 @@ wisc.hclust.ward <- hclust(data.dist, method = "ward.D2")
 plot(wisc.hclust.ward)
 ```
 
-![](Class08miniproject_files/figure-commonmark/unnamed-chunk-16-1.png)
+![](Class08_files/figure-commonmark/unnamed-chunk-16-1.png)
 
 ``` r
 table(cutree(wisc.hclust.ward, k = 2), diagnosis)
@@ -413,7 +413,7 @@ wisc.pr.hclust <- hclust(dist(wisc.pr$x[, 1:7]), method = "ward.D2")
 plot(wisc.pr.hclust)
 ```
 
-![](Class08miniproject_files/figure-commonmark/unnamed-chunk-17-1.png)
+![](Class08_files/figure-commonmark/unnamed-chunk-17-1.png)
 
 ``` r
 grps <- cutree(wisc.pr.hclust, k = 2)
@@ -439,7 +439,7 @@ ggplot(wisc.pr$x) +
   geom_point(col = grps)
 ```
 
-![](Class08miniproject_files/figure-commonmark/unnamed-chunk-19-1.png)
+![](Class08_files/figure-commonmark/unnamed-chunk-19-1.png)
 
 ``` r
 # Use the distance along the first 7 PCs for clustering i.e. wisc.pr$x[, 1:7]
@@ -532,7 +532,7 @@ points(npc[,1], npc[,2], col="blue", pch=16, cex=3)
 text(npc[,1], npc[,2], c(1,2), col="white")
 ```
 
-![](Class08miniproject_files/figure-commonmark/unnamed-chunk-24-1.png)
+![](Class08_files/figure-commonmark/unnamed-chunk-24-1.png)
 
 > **Q16. Which of these new patients should we prioritize for follow up
 > based on your results?**

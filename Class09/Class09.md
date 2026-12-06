@@ -217,7 +217,7 @@ library(bio3dview)
 view.pdb(hiv)
 ```
 
-![](Class09_StructuralBioinformaticspt1_files/figure-commonmark/unnamed-chunk-11-1.png)
+![](Class09_files/figure-commonmark/unnamed-chunk-11-1.png)
 
 ``` r
 # Select our two ASP 25 amino acids
@@ -231,7 +231,7 @@ view.pdb(hiv,
        )
 ```
 
-![](Class09_StructuralBioinformaticspt1_files/figure-commonmark/unnamed-chunk-12-1.png)
+![](Class09_files/figure-commonmark/unnamed-chunk-12-1.png)
 
 ## Predict the dynamics of ADK
 
@@ -249,14 +249,14 @@ adk <- read.pdb("6s36")
 m <- nma(adk)
 ```
 
-     Building Hessian...        Done in 0.034 seconds.
-     Diagonalizing Hessian...   Done in 0.717 seconds.
+     Building Hessian...        Done in 0.032 seconds.
+     Diagonalizing Hessian...   Done in 0.686 seconds.
 
 ``` r
 plot(m)
 ```
 
-![](Class09_StructuralBioinformaticspt1_files/figure-commonmark/unnamed-chunk-13-1.png)
+![](Class09_files/figure-commonmark/unnamed-chunk-13-1.png)
 
 Also make a little molecular moview (trajectory) for viewing in Mol-star
 
@@ -268,7 +268,7 @@ mktrj(m, file="adk_dynamics.pdb")
 view.nma(m)
 ```
 
-![](Class09_StructuralBioinformaticspt1_files/figure-commonmark/unnamed-chunk-15-1.png)
+![](Class09_files/figure-commonmark/unnamed-chunk-15-1.png)
 
 > Q10. Which of the packages above is found only on BioConductor and not
 > CRAN?

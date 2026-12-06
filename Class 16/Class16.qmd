@@ -1,33 +1,8 @@
 ---
 title: "Class 16"
 author: "Zarina Arreaga"
-format: html
+format: pdf
 ---
-
-
-
-
-
-
-
-
-
-complete questions 1 and 2 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 In a new terminal on my laptop, I will:
 First more or `ca` to where my keyfile is
@@ -50,17 +25,18 @@ Now i can `scp` to the remote machine:
 scp -i $KEY local.md $SERVER:. 
 
 
----
+
 ## !! REmemebr to STOP  your AWS. instance!!
--ON <https://awsed.ucsd.edu/>
+
 -Find your running instance 
+
 -Click *instance state* > *stop*
 
 This will suspend sow we stop being charged for the resources
 
 
 
----
+
 
 
 #Github Copilot Play 
