@@ -1,7 +1,7 @@
 # BIMM143 
 My classwork from [BIMM143 at UC San Diego](https://bioboot.github.io/bimm143_F26/)
 
-- Class 04: [Bioinformatics data analysis with R](Class04/Class04.md)
+- Class 04: [Bioinformatics data analysis with R](Class04/Class04)
 - Class 05: [Data exploration and visualization in R](Class05/Class05)
 - Class 06: [R functions](Class06/Class06)
 - Class 07: [Introduction to machine learning for Bioinformatics 1](Class07/Class07.md)
